@@ -1,0 +1,126 @@
+original file
+-----------------------------------
+/**
+ * @typedef Foo
+ * @property {string} @baz A description
+ * @property {string} even#ThisShouldBeAValidName!
+ * @prop {number} [options.retries=3]
+ */
+/** @prop {string} content-type*/
+
+-----------------------------------
+
+Grammar: TypeScript.tmLanguage
+-----------------------------------
+>/**
+ ^^^
+ source.ts comment.block.documentation.ts punctuation.definition.comment.ts
+> * @typedef Foo
+ ^^^
+ source.ts comment.block.documentation.ts
+    ^
+    source.ts comment.block.documentation.ts storage.type.class.jsdoc punctuation.definition.block.tag.jsdoc
+     ^^^^^^^
+     source.ts comment.block.documentation.ts storage.type.class.jsdoc
+            ^
+            source.ts comment.block.documentation.ts
+             ^^^
+             source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc
+> * @property {string} @baz A description
+ ^^^
+ source.ts comment.block.documentation.ts
+    ^
+    source.ts comment.block.documentation.ts storage.type.class.jsdoc punctuation.definition.block.tag.jsdoc
+     ^^^^^^^^
+     source.ts comment.block.documentation.ts storage.type.class.jsdoc
+             ^
+             source.ts comment.block.documentation.ts
+              ^
+              source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc punctuation.definition.bracket.curly.begin.jsdoc
+               ^^^^^^
+               source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc
+                     ^
+                     source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc punctuation.definition.bracket.curly.end.jsdoc
+                      ^
+                      source.ts comment.block.documentation.ts
+                       ^^^^
+                       source.ts comment.block.documentation.ts variable.other.jsdoc
+                           ^^^^^^^^^^^^^^^
+                           source.ts comment.block.documentation.ts
+> * @property {string} even#ThisShouldBeAValidName!
+ ^^^
+ source.ts comment.block.documentation.ts
+    ^
+    source.ts comment.block.documentation.ts storage.type.class.jsdoc punctuation.definition.block.tag.jsdoc
+     ^^^^^^^^
+     source.ts comment.block.documentation.ts storage.type.class.jsdoc
+             ^
+             source.ts comment.block.documentation.ts
+              ^
+              source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc punctuation.definition.bracket.curly.begin.jsdoc
+               ^^^^^^
+               source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc
+                     ^
+                     source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc punctuation.definition.bracket.curly.end.jsdoc
+                      ^
+                      source.ts comment.block.documentation.ts
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                       source.ts comment.block.documentation.ts variable.other.jsdoc
+> * @prop {number} [options.retries=3]
+ ^^^
+ source.ts comment.block.documentation.ts
+    ^
+    source.ts comment.block.documentation.ts storage.type.class.jsdoc punctuation.definition.block.tag.jsdoc
+     ^^^^
+     source.ts comment.block.documentation.ts storage.type.class.jsdoc
+         ^
+         source.ts comment.block.documentation.ts
+          ^
+          source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc punctuation.definition.bracket.curly.begin.jsdoc
+           ^^^^^^
+           source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc
+                 ^
+                 source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc punctuation.definition.bracket.curly.end.jsdoc
+                  ^
+                  source.ts comment.block.documentation.ts
+                   ^
+                   source.ts comment.block.documentation.ts variable.other.jsdoc punctuation.definition.optional-value.begin.bracket.square.jsdoc
+                    ^^^^^^^^^^^^^^^
+                    source.ts comment.block.documentation.ts variable.other.jsdoc
+                                   ^
+                                   source.ts comment.block.documentation.ts variable.other.jsdoc keyword.operator.assignment.jsdoc
+                                    ^
+                                    source.ts comment.block.documentation.ts variable.other.jsdoc source.embedded.ts
+                                     ^
+                                     source.ts comment.block.documentation.ts variable.other.jsdoc punctuation.definition.optional-value.end.bracket.square.jsdoc
+> */
+ ^
+ source.ts comment.block.documentation.ts
+  ^^
+  source.ts comment.block.documentation.ts punctuation.definition.comment.ts
+>/** @prop {string} content-type*/
+ ^^^
+ source.ts comment.block.documentation.ts punctuation.definition.comment.ts
+    ^
+    source.ts comment.block.documentation.ts
+     ^
+     source.ts comment.block.documentation.ts storage.type.class.jsdoc punctuation.definition.block.tag.jsdoc
+      ^^^^
+      source.ts comment.block.documentation.ts storage.type.class.jsdoc
+          ^
+          source.ts comment.block.documentation.ts
+           ^
+           source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc punctuation.definition.bracket.curly.begin.jsdoc
+            ^^^^^^
+            source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc
+                  ^
+                  source.ts comment.block.documentation.ts entity.name.type.instance.jsdoc punctuation.definition.bracket.curly.end.jsdoc
+                   ^
+                   source.ts comment.block.documentation.ts
+                    ^^^^^^^^^^^^
+                    source.ts comment.block.documentation.ts variable.other.jsdoc
+                                ^^
+                                source.ts comment.block.documentation.ts punctuation.definition.comment.ts
+>
+ ^
+ source.ts
